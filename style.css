@@ -25,12 +25,12 @@ body {
     padding: 24px;
 }
 
-@media (max-width: 375px) {
+/* @media (max-width: 375px) {
     body {
         background-image: url('./assets/images/background-pattern-mobile.svg');
         background-size: 100%;
     }
-}
+} */
 
 .faq-card {
     background-color: var(--white);
