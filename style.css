@@ -17,18 +17,18 @@ body {
     background-color: var(--purple-100);
     background-image: url('./assets/images/background-pattern-mobile.svg');
     background-repeat: no-repeat;
-    background-size: 100% 232px;
+    background-size: 100%;
     min-height: 100vh;
-    display: flex;
+    display: block;
     justify-content: center;
     align-items: center;
     padding: 24px;
 }
 
-@media (max-width: 768px) {
+@media (min-width: 768px) {
     body {
         background-image: url('./assets/images/background-pattern-desktop.svg');
-        background-size: 100% 320px;
+        background-size: 100%;
     }
 }
 
@@ -36,6 +36,8 @@ body {
     background-color: var(--white);
     width: 100%;
     max-width: 600px;
+    margin: 140px auto;
+    margin-bottom: 100px;
     padding: 40px;
     border-radius: 16px;
     box-shadow: 0 25px 50px -12px rgba(0,0,0,0.1);
@@ -108,3 +110,4 @@ p {
 
 .attribution { font-size: 11px; text-align: center; }
 .attribution a { color: hsl(228, 45%, 44%); }
+.attribution a:hover { color: #AD28EB; }
